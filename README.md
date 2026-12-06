@@ -80,6 +80,11 @@ signature change. Les binaires sont dans [Releases](../../releases).
 - `startForeground()` doit être appelé **tout en haut** de
   `onStartCommand()`, sinon crash quand le service redémarre en lecture.
 
+## Historique
+
+Voir [CHANGELOG.md](CHANGELOG.md) et [Releases](../../releases) : un binaire par version,
+de la v1.0 (premier build) à la v1.5 (finale).
+
 ## Licence
 
 Fait pour le plaisir. L'hymne appartient à ses auteurs.
