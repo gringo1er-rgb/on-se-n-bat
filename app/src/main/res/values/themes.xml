@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.OnSEnBat" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:statusBarColor">@color/violet_dark</item>
+        <item name="android:navigationBarColor">@color/violet_dark</item>
+    </style>
+
+    <style name="Theme.Transparent" parent="android:Theme.NoDisplay" />
+</resources>

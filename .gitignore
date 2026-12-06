@@ -1,0 +1,19 @@
+# Gradle / Android Studio
+.gradle/
+build/
+app/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Intermédiaires audio régénérables (16 kHz mono, produit par ffmpeg)
+chant_full16k.wav
+
+# APK : livrés en GitHub Releases, pas versionnés dans l'arbre
+*.apk
